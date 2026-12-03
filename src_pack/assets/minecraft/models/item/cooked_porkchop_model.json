@@ -3,21 +3,21 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [32, 32],
 	"textures": {
-		"2": "item/cooked_porkchop_3d",
+		"1": "item/cooked_porkchop_3d",
 		"particle": "item/cooked_porkchop_3d"
 	},
 	"elements": [
 		{
-			"from": [2, 0, 5],
-			"to": [14, 2, 12],
-			"rotation": {"angle": 0, "axis": "y", "origin": [7, 0, 7]},
+			"from": [3.5, 0, 5],
+			"to": [12.5, 2, 11],
+			"rotation": {"angle": 0, "axis": "y", "origin": [6.5, 0, 8]},
 			"faces": {
-				"north": {"uv": [6, 0, 12, 1], "texture": "#2"},
-				"east": {"uv": [6, 2, 9.5, 3], "texture": "#2"},
-				"south": {"uv": [6, 1, 12, 2], "texture": "#2"},
-				"west": {"uv": [6, 3, 9.5, 4], "texture": "#2"},
-				"up": {"uv": [0, 0, 6, 3.5], "texture": "#2"},
-				"down": {"uv": [0, 3.5, 6, 7], "texture": "#2"}
+				"north": {"uv": [4.5, 0, 9, 1], "texture": "#1"},
+				"east": {"uv": [4.5, 2, 7.5, 3], "texture": "#1"},
+				"south": {"uv": [4.5, 1, 9, 2], "texture": "#1"},
+				"west": {"uv": [4.5, 3, 7.5, 4], "texture": "#1"},
+				"up": {"uv": [0, 0, 4.5, 3], "texture": "#1"},
+				"down": {"uv": [0, 3, 4.5, 6], "texture": "#1"}
 			}
 		}
 	],
@@ -29,30 +29,29 @@
 			"translation": [0, 8, 0]
 		},
 		"firstperson_righthand": {
-			"rotation": [-90, 85, 90],
-			"translation": [0, 8.75, 0],
-			"scale": [0.9, 0.9, 0.9]
+			"rotation": [0, -90, 0],
+			"translation": [0, 8.5, 0]
 		},
 		"firstperson_lefthand": {
-			"rotation": [0, 0, 5],
-			"translation": [0, 8.75, 0],
-			"scale": [0.9, 0.9, 0.9]
+			"rotation": [0, -90, 0],
+			"translation": [0, 8.5, 0]
 		},
 		"ground": {
 			"translation": [0, 4.25, 0]
 		},
 		"head": {
-			"translation": [0, 14.5, 0]
+			"rotation": [-180, 0, -180],
+			"translation": [0, 14.25, 0]
 		},
 		"fixed": {
 			"rotation": [90, 0, 0],
-			"translation": [0, 0, 11.5],
-			"scale": [1.5, 1.5, 1.5]
+			"translation": [0, 0, 13],
+			"scale": [2, 2, 2]
 		},
 		"on_shelf": {
 			"rotation": [90, 0, 0],
-			"translation": [0, 0, 11.5],
-			"scale": [1.5, 1.5, 1.5]
+			"translation": [0, 0, 13],
+			"scale": [2, 2, 2]
 		}
 	}
 }
