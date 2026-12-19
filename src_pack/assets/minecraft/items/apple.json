@@ -15,9 +15,57 @@
       }
     ],
     "fallback": {
-      "type": "minecraft:model",
-      "model": "minecraft:item/apple_model",
-      "tints": []
+      "type": "minecraft:condition",
+      "property": "minecraft:using_item",
+      "on_false": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/apple_model",
+        "tints": []
+      },
+      "on_true": {
+        "type": "minecraft:range_dispatch",
+        "property": "minecraft:use_duration",
+        "scale": 1,
+        "entries": [
+          {
+            "threshold": 0,
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/apple_eatstate0_model",
+              "tints": []
+            }
+          },
+          {
+            "threshold": 8,
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/apple_eatstate1_model",
+              "tints": []
+            }
+          },
+          {
+            "threshold": 16,
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/apple_eatstate2_model",
+              "tints": []
+            }
+          },
+          {
+            "threshold": 24,
+            "model": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/apple_eatstate3_model",
+              "tints": []
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/apple_model",
+          "tints": []
+        }
+      }
     }
   }
 }
